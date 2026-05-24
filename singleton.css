@@ -1,0 +1,43 @@
+div i {
+    font-style: normal;
+    display: inline-block;
+    animation:
+        bounce 5s ease-in-out infinite,
+        color-cycle 5s linear infinite;
+    animation-delay: calc(-0.1s * var(--i));
+    font-size: 50px;
+}
+
+@keyframes bounce {
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(calc(-1 * 20px));
+    }
+}
+
+@keyframes color-cycle {
+    0% {
+        color: hsl(0, 33%, 66%);
+    }
+    17% {
+        color: hsl(60, 33%, 66%);
+    }
+    33% {
+        color: hsl(120, 33%, 66%);
+    }
+    50% {
+        color: hsl(180, 33%, 66%);
+    }
+    67% {
+        color: hsl(240, 33%, 66%);
+    }
+    83% {
+        color: hsl(300, 33%, 66%);
+    }
+    100% {
+        color: hsl(360, 33%, 66%);
+    }
+}
